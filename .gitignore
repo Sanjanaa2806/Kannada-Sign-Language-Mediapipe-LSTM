@@ -1,0 +1,6 @@
+*.h5
+*.npz
+dataset_consonants/
+dataset_vowels/
+venv/
+__pycache__/
